@@ -1,1 +1,0 @@
-{"name":"ponytail-codex","version":"1.0.0","private":true,"license":"MIT","description":"Codex-focused Ponytail derivative","engines":{"node":">=20"},"scripts":{"test":"node --test"}}

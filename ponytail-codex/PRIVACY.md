@@ -1,5 +1,0 @@
-# Privacy and local state
-
-The bundled hooks do not make network requests or collect telemetry. They receive host-provided hook JSON; process input transiently; and write only a mode value (`lite`, `full`, `ultra`, `off`) under the host-provided absolute `PLUGIN_DATA` directory. Session filenames use SHA-256 of the host session identifier. No prompts, transcripts, raw session identifiers, secrets or project files are intentionally stored by the hooks. The default mode is stored in `default-mode`; per-session mode files are under `sessions/`.
-
-State is local to the installed plugin's data directory; old session entries are retained until manually removed. To reset preferences, disable the plugin, close relevant sessions, and delete only its `default-mode` and `sessions/` state if desired. No automatic deletion or cleanup job runs. Do not share the data directory publicly. The host's own processing, logging, retention and tool behavior are governed by its settings and policies, not by this package. Skill guidance can recommend tools when needed for an authorized task; it does not independently run them.

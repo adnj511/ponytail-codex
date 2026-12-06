@@ -1,2 +1,0 @@
-# Repository maintenance
-Keep the Codex plugin lightweight: no runtime dependencies, telemetry, background services or unsolicited repo scans. Maintain backward-compatible core behavior and MIT attribution. Test hook changes with `npm test`; validate real Codex installation and behavior separately when available. Do not publish packages or push changes without authorization. Keep specialized instructions in references, and measure before claiming savings.

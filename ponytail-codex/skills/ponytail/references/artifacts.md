@@ -1,6 +1,0 @@
-# Artifacts and non-code work
-- Identify audience, intended use, output format, constraints, source material, language and accessibility needs. Deliver a complete artifact rather than a mockup if tools support it; preserve user content and intent during edits.
-- Documents: hierarchy, consistent typography, page numbering, tables, citations and RTL where needed. Inspect rendering for clipping and overflow. Presentations: clear narrative, legible visual hierarchy, appropriate charts and consistent layout. Spreadsheets: correct formulas/references, units, input/output distinction, reconciliation, edge cases and accessible formatting.
-- Design: match brand and requested style, ensure consistency and accessible contrast. For image/video/audio assets verify dimensions, formats, fidelity and rights; preserve originals when editing. Don't claim render/playback checks without performing them.
-- Planning and communication: actionable steps, owners/dependencies/deadlines only when grounded, risks and acceptance criteria. Match tone and requested language. Don't send/publish or modify external resources without authorization.
-- For specialized fields use appropriate references and tools; keep uncertainty visible. Preserve substance and completeness over brevity. Verify final file exists, opens, and matches requested format when possible.
