@@ -1,0 +1,40 @@
+{
+  "name": "ponytail-codex",
+  "version": "1.0.0",
+  "description": "Risk-adaptive, evidence-driven Codex workflow: complete solutions, targeted context, secure engineering and minimal unnecessary work.",
+  "author": {
+    "name": "adnj511",
+    "url": "https://github.com/adnj511"
+  },
+  "homepage": "https://github.com/adnj511/ponytail-codex",
+  "repository": "https://github.com/adnj511/ponytail-codex",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "engineering",
+    "context-efficiency"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Ponytail Codex",
+    "shortDescription": "Efficient, risk-adaptive Codex workflows",
+    "longDescription": "Target context and verification to the task, reuse existing solutions and preserve correctness, security and user requirements.",
+    "developerName": "adnj511",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions",
+      "Lifecycle hooks"
+    ],
+    "websiteURL": "https://github.com/adnj511/ponytail-codex",
+    "defaultPrompt": [
+      "Use the smallest complete solution.",
+      "Review the change for correctness, security and regressions.",
+      "Investigate the root cause and verify the fix."
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/codex-icon.png",
+    "logo": "./assets/logo.png"
+  }
+}

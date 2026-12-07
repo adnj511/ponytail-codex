@@ -1,0 +1,21 @@
+{
+  "name": "ponytail-codex",
+  "interface": {
+    "displayName": "Ponytail Codex"
+  },
+  "plugins": [
+    {
+      "name": "ponytail-codex",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/adnj511/ponytail-codex.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
